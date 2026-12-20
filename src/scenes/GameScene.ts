@@ -10,7 +10,7 @@ import { load, save } from '../save';
 import { Menu, PixelText, addPaper, ensureTextures, textWidth } from '../ui';
 
 const STEP = 1 / 120;
-const GHOST_ALPHA = 0.13;
+const GHOST_ALPHA = 0.22;
 
 type Mode = 'play' | 'dead' | 'won' | 'paused';
 
